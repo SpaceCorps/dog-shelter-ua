@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is archived and no longer maintained. It is kept read-only for reference.
+
 # Paws & Hearts Dog Shelter Website
 
 A modern, responsive website for a dog shelter built with React, TypeScript, and shadcn/ui components. The website helps connect rescue dogs with loving families through an intuitive adoption process.
